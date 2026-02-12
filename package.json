@@ -1,0 +1,26 @@
+{
+  "name": "home-work-63",
+  "version": "1.0.0",
+  "description": "Express server with favicon, cookies and JWT authentication",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "express",
+    "cookies",
+    "jwt",
+    "pug",
+    "ejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "pug": "^3.0.3"
+  }
+}
